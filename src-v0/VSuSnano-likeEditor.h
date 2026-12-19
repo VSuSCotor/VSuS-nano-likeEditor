@@ -478,7 +478,7 @@ void edit(const char * path){
       }
       
             //del a char
-            else{
+      else{
       	rmchar(data.table[cury].get, curx - 1);
       	data.table[cury].len--;
       	curx--;
@@ -503,7 +503,7 @@ void edit(const char * path){
     default:
       
       if( c < ' ' || c > '~')
-	break;
+	      break;
       
       sinsertchar(data.table + cury, curx, c);
       renderStatus = line;
