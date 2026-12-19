@@ -326,14 +326,14 @@ void edit(const char * path){
 	      move(1, 41);
 	      char ans =  getch();
       
-	if(ans == 'y'){
-	  dosave = TRUE;
-	  break;
-	}
-	else if(ans == 'n'){
-	  dosave = FALSE;
-	  break;
-	}
+      	if(ans == 'y'){
+      	  dosave = TRUE;
+      	  break;
+      	}
+      	else if(ans == 'n'){
+      	  dosave = FALSE;
+      	  break;
+      	}
       }
       while(1){
 	      clear();
