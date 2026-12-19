@@ -209,35 +209,35 @@ void edit(const char * path){
       
       for(int i = 0; i < getmaxy(stdscr) && i + pageoffset_y < data.count; i++){
 	
-	if(data.table[i + pageoffset_y].len - 1 <= pageoffset_x){
-	  printw("\n");
-	  continue;
-	}
-	
-	char s[data.table[i + pageoffset_y].len - pageoffset_x];
-	strcpy(s, data.table[i + pageoffset_y].get + pageoffset_x);
-	if(data.table[i + pageoffset_y].len - 1 > getmaxx(stdscr) + pageoffset_x){
-	  //s[getmaxx(stdscr)-1] = '#';
-	  s[getmaxx(stdscr)] = '\0';
-	}
-	printw("%s", s);
+      	if(data.table[i + pageoffset_y].len - 1 <= pageoffset_x){
+      	  printw("\n");
+      	  continue;
+      	}
+  	
+      	char s[data.table[i + pageoffset_y].len - pageoffset_x];
+      	strcpy(s, data.table[i + pageoffset_y].get + pageoffset_x);
+      	if(data.table[i + pageoffset_y].len - 1 > getmaxx(stdscr) + pageoffset_x){
+      	  //s[getmaxx(stdscr)-1] = '#';
+      	  s[getmaxx(stdscr)] = '\0';
+      	}
+      	printw("%s", s);
       }
-      renderStatus = none;
+        renderStatus = none;
     }
 
     else if(renderStatus == line){
       curs_set(0);
-
+      
       move(cury - pageoffset_y, 0);
       clrtoeol();
-
       
-    char s[data.table[cury].len - pageoffset_x];
-	  strcpy(s, data.table[cury].get + pageoffset_x);
-	  if(data.table[cury].len - 1 > getmaxx(stdscr) + pageoffset_x){
-	  //s[getmaxx(stdscr)-1] = '#';
-	  s[getmaxx(stdscr)] = '\0';
-	}
+      
+      char s[data.table[cury].len - pageoffset_x];
+  	  strcpy(s, data.table[cury].get + pageoffset_x);
+  	  if(data.table[cury].len - 1 > getmaxx(stdscr) + pageoffset_x){
+  	  //s[getmaxx(stdscr)-1] = '#';
+  	  s[getmaxx(stdscr)] = '\0';
+	    }
       printw("%s", s);
       renderStatus = none;
     }
