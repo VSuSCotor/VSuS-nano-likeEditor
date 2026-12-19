@@ -235,8 +235,8 @@ void edit(const char * path){
       char s[data.table[cury].len - pageoffset_x];
   	  strcpy(s, data.table[cury].get + pageoffset_x);
   	  if(data.table[cury].len - 1 > getmaxx(stdscr) + pageoffset_x){
-  	  //s[getmaxx(stdscr)-1] = '#';
-  	  s[getmaxx(stdscr)] = '\0';
+    	  //s[getmaxx(stdscr)-1] = '#';
+    	  s[getmaxx(stdscr)] = '\0';
 	    }
       printw("%s", s);
       renderStatus = none;
