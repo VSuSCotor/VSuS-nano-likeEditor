@@ -411,8 +411,8 @@ void edit(const char * path){
     case KEY_DC:
 
       //join lines
-      if(curx >= data.table[cury].len - 2){
-	if(cury >= data.count - 1 || data.table[cury].get[curx] != '\n') break;
+      if(curx >= data.table[cury].len - 1 || data.table[cury].get[curx] == '\n'){
+	if(cury >= data.count - 1) break;
 
 	//remove \n in the former line
 	rmchar(data.table[cury].get, data.table[cury].len - 1);
