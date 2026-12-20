@@ -1,8 +1,0 @@
-# Compiled binaries
-a.out
-*.o
-
-# Editor backups
-*~
-# Temporary files
-*.swp
